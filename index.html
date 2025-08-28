@@ -85,7 +85,6 @@
                             <label class="block text-sm font-medium text-gray-600 mb-2">Técnico Responsable</label>
                             <input type="text" id="tecnico-responsable" class="w-full p-3 border border-gray-300 rounded-lg bg-white" placeholder="Nombre del técnico" required>
                         </div>
-                        <!-- AJUSTE: Nuevos campos para conformidad del cliente -->
                         <div class="mb-4">
                             <label class="block text-sm font-medium text-gray-600 mb-2">Recibido por (Nombre)</label>
                             <input type="text" id="recibido-por-nombre" class="w-full p-3 border border-gray-300 rounded-lg bg-white" placeholder="Nombre de quien recibe el trabajo" required>
@@ -94,7 +93,6 @@
                             <label class="block text-sm font-medium text-gray-600 mb-2">Cargo (Opcional)</label>
                             <input type="text" id="recibido-por-cargo" class="w-full p-3 border border-gray-300 rounded-lg bg-white" placeholder="Cargo de quien recibe">
                         </div>
-                        <!-- FIN DEL AJUSTE -->
                         <div class="mb-6">
                             <label class="block text-sm font-medium text-gray-600 mb-2">Garantía Técnica (Opcional)</label>
                             <div class="flex space-x-3 mb-2">
@@ -215,8 +213,7 @@
     </div>
 
     <!-- MODALES -->
-
-    <!-- Modal Reportar Avería -->
+    <!-- ... (Todos los modales se mantienen igual) ... -->
     <div id="modal-averia" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-xl shadow-2xl p-6 w-full max-w-md">
             <div class="text-center mb-6">
@@ -248,7 +245,6 @@
         </div>
     </div>
 
-    <!-- Modal Login PIN -->
     <div id="modal-login" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-xl shadow-2xl p-6 w-full max-w-sm">
             <div class="text-center mb-6">
@@ -282,7 +278,6 @@
         </div>
     </div>
 
-    <!-- Modal de alerta de seguridad -->
     <div id="alerta-seguridad" class="hidden fixed inset-0 z-60 bg-black bg-opacity-80 flex items-center justify-center p-4">
         <div class="bg-gradient-to-br from-red-50 to-orange-50 border-2 border-red-500 rounded-lg p-6 max-w-md shadow-2xl">
             <div class="text-center mb-4">
@@ -308,7 +303,6 @@
         </div>
     </div>
 
-    <!-- Modal Lista de Averías -->
     <div id="modal-averias-lista" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-xl shadow-2xl p-6 w-full max-w-2xl max-h-[90vh] flex flex-col text-gray-800">
             <div class="flex justify-between items-center mb-4 border-b pb-3">
@@ -319,7 +313,6 @@
         </div>
     </div>
 
-    <!-- Modal Editar Trabajo -->
     <div id="modal-editar-trabajo" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-xl shadow-2xl p-6 w-full max-w-lg text-gray-800">
             <h3 class="text-xl font-bold mb-4">Editar Registro de Trabajo</h3>
@@ -341,12 +334,10 @@
         </div>
     </div>
 
-    <!-- Toast de Confirmación -->
     <div id="toast-confirmacion" class="hidden fixed bottom-5 right-5 bg-green-600 text-white py-2 px-4 rounded-lg shadow-lg transition-opacity duration-300 opacity-0">
         Acción completada
     </div>
 
-    <!-- Modal Simple para Agregar Cliente -->
     <div id="modal-cliente-simple" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-lg shadow-xl p-6 w-full max-w-md">
             <h3 class="text-xl font-bold text-gray-900 mb-4">Agregar Cliente</h3>
@@ -359,7 +350,6 @@
         </div>
     </div>
 
-    <!-- Modal Editar Cliente -->
     <div id="modal-editar-cliente" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-lg shadow-xl p-6 w-full max-w-md">
             <h3 class="text-xl font-bold text-gray-900 mb-4">Editar Cliente</h3>
@@ -373,7 +363,6 @@
         </div>
     </div>
     
-    <!-- Modal Gestionar Productos -->
     <div id="modal-productos" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-lg p-6 w-full max-w-2xl max-h-[90vh] flex flex-col">
             <div class="flex justify-between items-center mb-4">
@@ -411,7 +400,6 @@
         </div>
     </div>
 
-    <!-- Modal Editar Producto -->
     <div id="modal-editar-producto" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-lg p-6 w-full max-w-lg">
             <h3 class="text-xl font-bold mb-4">Editar Producto</h3>
@@ -433,7 +421,6 @@
         </div>
     </div>
 
-    <!-- Modal Confirmar Eliminación Equipo -->
     <div id="modal-confirmar-eliminar" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-lg p-6 max-w-sm text-center">
             <h3 class="text-lg font-bold text-gray-900 mb-2">Confirmar Eliminación</h3>
@@ -446,7 +433,6 @@
         </div>
     </div>
 
-    <!-- Modal Confirmar Eliminación Cliente -->
     <div id="modal-confirmar-eliminar-cliente" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4">
         <div class="bg-white rounded-lg p-6 max-w-sm text-center">
             <h3 class="text-lg font-bold text-gray-900 mb-2">Confirmar Eliminación de Cliente</h3>
@@ -488,10 +474,12 @@
         let productosDisponibles = [];
         let equiposDelClienteActual = [];
         let failedPinAttempts = 0;
-        const DOMINIO_BASE = "https://cassar-technical-services.web.app";
+        // AJUSTE FINAL: Apuntar al dominio correcto
+        const DOMINIO_BASE = "https://servicios.grupo-cassar.com";
 
 
         // --- FUNCIONES DE NAVEGACIÓN Y UTILIDADES ---
+        // ... (El resto del código JavaScript se mantiene igual) ...
         function mostrarVista(vistaId) {
             const vistas = ['loading-view', 'error-view', 'data-view', 'tecnico-view', 'anestis-view'];
             vistas.forEach(id => { 
@@ -524,7 +512,6 @@
             }
         }
 
-        // --- LÓGICA DE LOGIN (PIN) ---
         function actualizarPinDisplay() {
             const pin = document.getElementById('pin-directo').value;
             document.getElementById('btn-confirmar').disabled = pin.length !== 4;
@@ -565,7 +552,6 @@
             }
         }
 
-        // --- CARGA DE DATOS PRINCIPAL ---
         async function cargarDatos() {
             try {
                 const params = new URLSearchParams(window.location.search); 
@@ -643,7 +629,6 @@
                         </div>`;
                     }
 
-                    // AJUSTE: Lógica para mostrar la conformidad del cliente
                     let conformidadHtml = '';
                     if (trabajo.recibido_por_nombre && trabajo.recibido_por_nombre.trim() !== '') {
                         let cargoHtml = '';
@@ -731,7 +716,6 @@
             }
         }
 
-        // --- GESTIÓN DE AVERÍAS ---
         async function cargarContadoresYAverias() {
             try {
                 const qPendientes = query(collection(db, "Averias_Reportadas"), where("estado", "==", "pendiente"));
@@ -819,7 +803,6 @@
             return `<div class="bg-gray-100 p-4 rounded-lg border-l-4 ${borderColorClass}"><p class="font-bold text-lg text-gray-900">${averia.equipo_descripcion}</p><p class="text-sm text-gray-600">${averia.cliente_nombre}</p><p class="text-xs text-gray-500 mt-1">Reportado el: ${fecha}</p><p class="mt-3 text-gray-700 bg-gray-200 p-3 rounded">${averia.descripcion_problema}</p><div class="mt-4 flex justify-end space-x-2">${botonesHtml}</div></div>`;
         }
 
-        // --- GESTIÓN DE CLIENTES, PRODUCTOS Y EQUIPOS ---
         function generarPrefijoEquipo(marca, modelo) {
             const marcaLimpia = marca.replace(/[^a-zA-Z]/g, '').toUpperCase();
             const modeloLimpio = modelo.replace(/[^a-zA-Z]/g, '').toUpperCase();
@@ -1042,7 +1025,7 @@
                 document.getElementById('nueva-categoria').value = '';
                 document.getElementById('nueva-marca').value = '';
                 document.getElementById('nuevo-modelo').value = '';
-                await cargarListaProductos(); // Recargar la lista
+                await cargarListaProductos();
             } catch (error) {
                 console.error("Error guardando producto:", error);
                 alert("Error al guardar el producto.");
@@ -1058,7 +1041,6 @@
                 const productos = [];
                 querySnapshot.forEach(doc => productos.push({ id: doc.id, ...doc.data() }));
 
-                // Ordenar en JS
                 productos.sort((a, b) => {
                     if (a.categoria < b.categoria) return -1;
                     if (a.categoria > b.categoria) return 1;
@@ -1184,8 +1166,6 @@
             actualizarVistaEquipos(equiposFiltrados);
         }
 
-
-        // --- PANEL ADMIN ---
         async function actualizarPanelAdmin() {
             await cargarHistorialResumido();
             await contarTrabajosEquipo();
@@ -1266,11 +1246,9 @@
                 }
             }
         }
-// --- EVENT LISTENERS ---
         document.addEventListener('DOMContentLoaded', () => {
             cargarDatos();
             
-            // Botones principales
             document.getElementById('btn-reportar-averia').addEventListener('click', () => document.getElementById('modal-averia').classList.remove('hidden'));
             document.getElementById('btn-acceso-tecnico').addEventListener('click', () => {
                 failedPinAttempts = 0;
@@ -1279,7 +1257,6 @@
                 document.getElementById('pin-directo').focus();
             });
 
-            // Lógica del PIN Pad
             document.querySelectorAll('.pin-btn').forEach(btn => btn.addEventListener('click', () => añadirDigitoPIN(btn.dataset.digit)));
             document.getElementById('btn-borrar').addEventListener('click', borrarDigitoPIN);
             document.getElementById('btn-cancelar').addEventListener('click', () => document.getElementById('modal-login').classList.add('hidden'));
@@ -1299,7 +1276,7 @@
                 if (userData) {
                     currentUser = userData;
                     document.getElementById('modal-login').classList.add('hidden');
-                    failedPinAttempts = 0; // Resetear contador en login exitoso
+                    failedPinAttempts = 0;
                     if (userData.nivel_acceso === 'anestis' || userData.nivel_acceso === 'administrador') {
                         document.getElementById('admin-equipo-desc').textContent = equipoData.equipo_descripcion;
                         document.getElementById('admin-cliente-nombre').textContent = equipoData.cliente_nombre;
@@ -1320,7 +1297,7 @@
                     if (failedPinAttempts >= 2) {
                         document.getElementById('modal-login').classList.add('hidden');
                         document.getElementById('alerta-seguridad').classList.remove('hidden');
-                        failedPinAttempts = 0; // Resetear después de mostrar alerta
+                        failedPinAttempts = 0;
                     } else {
                         alert('PIN incorrecto');
                     }
@@ -1332,7 +1309,6 @@
                 document.getElementById('alerta-seguridad').classList.add('hidden');
             });
 
-            // Formulario de Reporte de Avería
             document.getElementById('btn-cancelar-averia').addEventListener('click', () => document.getElementById('modal-averia').classList.add('hidden'));
             document.getElementById('form-reportar-averia').addEventListener('submit', async (e) => {
                 e.preventDefault();
@@ -1367,24 +1343,20 @@
                 }
             });
 
-            // Botón de Logout del panel de técnico
             document.getElementById('btn-logout').addEventListener('click', () => {
                 currentUser = null;
                 mostrarVista('data-view');
             });
             
-            // Botón de Logout del panel de administrador
             document.getElementById('btn-logout-anestis').addEventListener('click', () => {
                 currentUser = null;
                 mostrarVista('data-view');
             });
 
-            // Listener para el botón "Volver" del panel de técnico
             document.getElementById('btn-volver-tecnico').addEventListener('click', () => {
                 mostrarVista('anestis-view');
             });
             
-            // Formulario de Nuevo Trabajo (Técnico)
             document.getElementById('form-nuevo-trabajo').addEventListener('submit', async (e) => {
                 e.preventDefault();
                 const descripcion = document.getElementById('descripcion-trabajo').value.trim();
@@ -1424,7 +1396,7 @@
                 try {
                     await addDoc(collection(db, "Historial"), trabajoData);
                     e.target.reset();
-                    document.getElementById('tecnico-responsable').value = currentUser.nombre; // Resetear al técnico actual
+                    document.getElementById('tecnico-responsable').value = currentUser.nombre;
                     await cargarHistorialCompleto();
                     if (currentUser.nivel_acceso !== 'tecnico') {
                         await actualizarPanelAdmin();
@@ -1436,7 +1408,6 @@
                 }
             });
             
-            // Listeners del Panel de Admin
             document.getElementById('btn-agregar-cliente').addEventListener('click', () => document.getElementById('modal-cliente-simple').classList.remove('hidden'));
             document.getElementById('btn-ver-todas-averias').addEventListener('click', cargarYMostrarAverias);
             document.getElementById('tarjeta-gestion-averias').addEventListener('click', cargarYMostrarAverias);
@@ -1450,7 +1421,6 @@
             });
             document.getElementById('btn-ver-historial-completo').addEventListener('click', () => mostrarVista('tecnico-view'));
 
-            // Listeners de la lista de historial resumido (Editar/Eliminar)
             document.getElementById('historial-resumido-lista').addEventListener('click', (e) => {
                 const target = e.target.closest('button');
                 if (!target) return;
@@ -1461,7 +1431,6 @@
             document.getElementById('form-editar-trabajo').addEventListener('submit', guardarCambiosTrabajo);
             document.getElementById('btn-cancelar-editar-trabajo').addEventListener('click', () => document.getElementById('modal-editar-trabajo').classList.add('hidden'));
 
-            // Listeners del Modal Agregar Cliente
             document.getElementById('btn-cancelar-cliente').addEventListener('click', () => {
                 document.getElementById('modal-cliente-simple').classList.add('hidden');
                 document.getElementById('nombre-cliente-nuevo').value = '';
@@ -1477,14 +1446,13 @@
                 try {
                     await crearCliente(nombre, nota);
                     mostrarConfirmacion('Cliente guardado exitosamente');
-                    document.getElementById('btn-cancelar-cliente').click(); // Cierra y limpia el modal
-                    await cargarListaClientesAdmin(); // Recarga la lista
+                    document.getElementById('btn-cancelar-cliente').click();
+                    await cargarListaClientesAdmin();
                 } catch (error) {
                     alert('Error al guardar el cliente.');
                 }
             });
 
-            // Listeners para la lista de clientes (Editar/Eliminar)
             document.getElementById('lista-clientes-admin').addEventListener('click', (e) => {
                 const target = e.target.closest('button');
                 if (!target) return;
@@ -1502,11 +1470,9 @@
                 }
             });
 
-            // Listeners para el Modal Editar Cliente
             document.getElementById('btn-cancelar-editar').addEventListener('click', () => document.getElementById('modal-editar-cliente').classList.add('hidden'));
             document.getElementById('btn-guardar-editar').addEventListener('click', guardarCambiosCliente);
 
-            // Listener para el formulario de añadir equipo
             document.getElementById('form-nuevo-equipo').addEventListener('submit', async (e) => {
                 e.preventDefault();
                 const clienteId = document.getElementById('cliente-id-equipo-form').value;
@@ -1532,7 +1498,6 @@
                 }
             });
             
-            // Listener para los botones de copiar URL y ELIMINAR EQUIPO
             document.getElementById('lista-equipos-del-cliente').addEventListener('click', async (e) => {
                 const target = e.target.closest('button');
                 if (!target) return;
@@ -1549,7 +1514,6 @@
                 }
             });
             
-            // Listeners para el modal de confirmación de eliminar equipo
             document.getElementById('btn-cancelar-eliminar').addEventListener('click', () => {
                 document.getElementById('modal-confirmar-eliminar').classList.add('hidden');
             });
@@ -1570,7 +1534,6 @@
                 }
             });
 
-            // Listeners para el nuevo modal de confirmación de eliminar cliente
             document.getElementById('btn-cancelar-eliminar-cliente').addEventListener('click', () => {
                 document.getElementById('modal-confirmar-eliminar-cliente').classList.add('hidden');
             });
@@ -1578,7 +1541,6 @@
             document.getElementById('btn-confirmar-eliminar-cliente').addEventListener('click', async (e) => {
                 const clienteId = e.target.dataset.clienteId;
                 try {
-                    // Primero, eliminar todos los equipos asociados al cliente
                     const q = query(collection(db, "Equipos"), where("cliente_id", "==", clienteId));
                     const equiposSnapshot = await getDocs(q);
                     const deletePromises = [];
@@ -1587,13 +1549,11 @@
                     });
                     await Promise.all(deletePromises);
 
-                    // Luego, eliminar al cliente
                     await deleteDoc(doc(db, "Clientes", clienteId));
                     
                     document.getElementById('modal-confirmar-eliminar-cliente').classList.add('hidden');
                     mostrarConfirmacion("Cliente y todos sus equipos han sido eliminados.");
                     
-                    // Ocultar el panel de equipos si el cliente eliminado estaba seleccionado
                     const panelEquipos = document.getElementById('panel-equipos-cliente');
                     if (!panelEquipos.classList.contains('hidden') && document.getElementById('cliente-id-equipo-form').value === clienteId) {
                         panelEquipos.classList.add('hidden');
@@ -1607,7 +1567,6 @@
             });
 
 
-            // Listeners para el modal de productos
             document.getElementById('btn-gestionar-productos').addEventListener('click', () => {
                 document.getElementById('modal-productos').classList.remove('hidden');
                 cargarListaProductos();
@@ -1617,7 +1576,6 @@
             });
             document.getElementById('btn-guardar-producto').addEventListener('click', guardarProducto);
             
-            // Listener para la lista de productos (Editar/Eliminar)
             document.getElementById('lista-productos-disponibles').addEventListener('click', (e) => {
                 const target = e.target.closest('button');
                 if (!target) return;
@@ -1629,13 +1587,11 @@
                 }
             });
 
-            // Listeners para el modal de editar producto
             document.getElementById('btn-cancelar-editar-producto').addEventListener('click', () => {
                 document.getElementById('modal-editar-producto').classList.add('hidden');
             });
             document.getElementById('btn-guardar-cambios-producto').addEventListener('click', guardarCambiosProducto);
             
-            // Listeners para los dropdowns de equipo y filtrado
             document.getElementById('categoria-select').addEventListener('change', (e) => {
                 const categoria = e.target.value;
                 document.getElementById('marca-select').disabled = true;
